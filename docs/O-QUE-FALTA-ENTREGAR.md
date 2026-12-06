@@ -1,20 +1,18 @@
-# O que falta para entregar (só o Eduardo pode fazer)
+# Situação da entrega
 
-Tudo o que é código, teste, README, fluxograma e PDF teórico já está pronto, commitado e publicado
-em https://github.com/edugcfound/rentsmart. Faltam os passos que dependem da sua conta e da sua voz:
+Nada pendente. Os três entregáveis estão prontos:
 
-1. **Confirmar o prazo no AVA** — o documento do trabalho não informa a data.
-2. **Nome do professor(a) na capa do PDF** — abrir `docs/parte-teorica/parte-teorica.html` num editor,
-   trocar o texto `preencher` (na capa) pelo nome e salvar. Depois gerar o PDF de novo e enviar:
+| Entregável | Peso | Onde está |
+|---|---|---|
+| Parte teórica (PDF) | 25% | `docs/parte-teorica/Parte Teorica - RentSmart - Eduardo.pdf` (links do repositório e do vídeo na capa) |
+| Parte prática (código, testes, README, CSV) | 50% | este repositório: https://github.com/edugcfound/rentsmart |
+| Vídeo pitch (até 4 min) | 25% | https://youtu.be/M42FvQPczdE (YouTube, não listado, 3min56) |
 
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File docs\parte-teorica\gerar-pdf.ps1
-   ```
+Envio: AVA da UniFECAF, atividade "Entrega do Trabalho" (prazo: 11/12/2026 23:59), com o PDF anexado e
+os links do repositório e do vídeo no campo de comentários.
 
-   e em seguida `git add -A`, `git commit -m "docs: nome do professor na capa"`, `git push`.
-3. ~~Criar o repositório no GitHub e enviar o projeto~~ — **feito em 2026-11-23**: https://github.com/edugcfound/rentsmart (público).
-   O link já está no PDF. Para enviar mudanças futuras: `git add -A`, `git commit -m "mensagem"`, `git push`.
-4. **Gravar o vídeo** seguindo `docs/roteiro-video.md` (até 4 min), publicar no YouTube como
-   **Não listado** e testar o link numa janela anônima.
-5. **Enviar no AVA**: o PDF `docs/parte-teorica/Parte Teorica - RentSmart - Eduardo.pdf`, o link do
-   repositório e o link do vídeo.
+Para regerar o PDF depois de editar `docs/parte-teorica/parte-teorica.html`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File docs\parte-teorica\gerar-pdf.ps1
+```

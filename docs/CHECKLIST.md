@@ -53,9 +53,9 @@ Legenda: ✅ feito e verificado · 🟡 preparado, depende do Eduardo · ⬜ pen
 | E13 | PDF: estrutura de classes (atributos e métodos) | Teórica | ✅ seção 4 |
 | E14 | PDF: justificativa de pensamento algorítmico + POO | Teórica | ✅ seção 5 |
 | E15 | Documentação corresponde ao programa desenvolvido | Teórica | ✅ (gerada a partir do código final) |
-| E16 | Vídeo pitch de até 4 min com tela (problema, fluxograma, classes, código, execução, CSV, POO) | Vídeo 25% | 🟡 roteiro em `docs/roteiro-video.md`; gravar e publicar é com o Eduardo |
-| E17 | Vídeo publicado no YouTube (não listado) ou plataforma acessível | Vídeo | 🟡 Eduardo |
-| E18 | Conferir que o link do repositório e do vídeo estão acessíveis antes de enviar | — | 🟡 Eduardo |
+| E16 | Vídeo pitch de até 4 min com tela (problema, fluxograma, classes, código, execução, CSV, POO) | Vídeo 25% | ✅ 3min56, legendado, com os 7 tópicos (roteiro em `docs/roteiro-video.md`) |
+| E17 | Vídeo publicado no YouTube (não listado) ou plataforma acessível | Vídeo | ✅ https://youtu.be/M42FvQPczdE (não listado) |
+| E18 | Conferir que o link do repositório e do vídeo estão acessíveis antes de enviar | — | ✅ conferidos sem login em 2026-12-05 |
 
 ## D. Pontos que o documento não define (decisões tomadas e justificadas)
 
@@ -70,9 +70,9 @@ Legenda: ✅ feito e verificado · 🟡 preparado, depende do Eduardo · ⬜ pen
 | D07 | Divisão que não dá centavos exatos (ex.: 3x) | Os centavos que sobram vão para as primeiras parcelas: 3x = 666,67 + 666,67 + 666,66 (soma exata R$ 2.000,00). |
 | D08 | Em que meses a taxa é cobrada na projeção? | Nos primeiros meses do contrato (parcela 1 no mês 1, até a parcela N no mês N). |
 | D09 | Formato do CSV | Separador `;`, vírgula decimal e UTF-8 com BOM, para abrir direto no Excel em português. Uma linha por mês (12) + linha TOTAL. |
-| D10 | Prazo de entrega | Não consta no documento: confirmar no AVA. |
+| D10 | Prazo de entrega | Não consta no documento; no AVA: até 11/12/2026 23:59. |
 
-## E. Pendências do Eduardo
+## E. Situação da entrega
 
-Ver [`O-QUE-FALTA-ENTREGAR.md`](O-QUE-FALTA-ENTREGAR.md): nome do professor na capa do PDF, gravar e publicar o vídeo, conferir os links e
-enviar no AVA.
+Todos os itens estão prontos. Entrega no AVA (atividade "Entrega do Trabalho"): o PDF da parte
+teórica anexado, com os links do repositório e do vídeo. Ver [`O-QUE-FALTA-ENTREGAR.md`](O-QUE-FALTA-ENTREGAR.md).

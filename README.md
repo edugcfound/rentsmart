@@ -7,6 +7,7 @@ projeção dos 12 primeiros meses**.
 
 Trabalho da disciplina *Algorithmic Thinking & Introduction to Object-Oriented Programming* —
 UniFECAF. Aluno: Eduardo Gomes Costa. Repositório: https://github.com/edugcfound/rentsmart
+Vídeo pitch (YouTube, não listado, 3min56): https://youtu.be/M42FvQPczdE
 
 ## Como executar
 
